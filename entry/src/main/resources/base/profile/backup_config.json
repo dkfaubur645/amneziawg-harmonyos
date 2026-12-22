@@ -1,0 +1,13 @@
+{
+  "restorationConfigs": [
+    {
+      "name": "backupConfig",
+      "bundleMode": "include",
+      "allowToRestore": true,
+      "include": [
+        "files/tunnels",
+        "files/preferences"
+      ]
+    }
+  ]
+}

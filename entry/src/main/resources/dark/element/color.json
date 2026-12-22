@@ -1,0 +1,33 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#FF0E1116" },
+
+    { "name": "primary", "value": "#FF4CC581" },
+    { "name": "primary_dark", "value": "#FF35A366" },
+    { "name": "primary_light", "value": "#334CC581" },
+    { "name": "accent", "value": "#FF4DABF7" },
+
+    { "name": "text_primary", "value": "#E6FFFFFF" },
+    { "name": "text_secondary", "value": "#99FFFFFF" },
+    { "name": "text_hint", "value": "#66FFFFFF" },
+
+    { "name": "background", "value": "#FF0E1116" },
+    { "name": "surface", "value": "#FF181C24" },
+    { "name": "surface_alt", "value": "#FF21262F" },
+    { "name": "divider", "value": "#14FFFFFF" },
+    { "name": "shadow", "value": "#40000000" },
+
+    { "name": "tunnel_up", "value": "#FF4CC581" },
+    { "name": "tunnel_down", "value": "#FF6E7681" },
+    { "name": "tunnel_connecting", "value": "#FFF5B83D" },
+    { "name": "danger", "value": "#FFF25B60" },
+
+    { "name": "on_primary", "value": "#FF0B120E" },
+
+    { "name": "log_background", "value": "#FF12151C" },
+    { "name": "log_text", "value": "#FFD4D4D4" },
+    { "name": "log_info", "value": "#FF569CD6" },
+    { "name": "log_warning", "value": "#FFDCDCAA" },
+    { "name": "log_error", "value": "#FFF44747" }
+  ]
+}

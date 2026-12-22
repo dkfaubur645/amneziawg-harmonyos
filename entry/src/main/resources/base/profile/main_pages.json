@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/TunnelDetail",
+    "pages/TunnelEditor",
+    "pages/Settings",
+    "pages/AddTunnels",
+    "pages/LogViewer"
+  ]
+}

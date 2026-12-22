@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.0.0",
+  "name": "amneziawg_harmonyos",
+  "version": "1.0.0",
+  "description": "AmneziaWG for HarmonyOS",
+  "main": "",
+  "author": "Amnezia",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.30"
+  }
+}

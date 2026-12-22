@@ -1,0 +1,628 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "AWG"
+    },
+    {
+      "name": "module_desc",
+      "value": "AWG for HarmonyOS"
+    },
+    {
+      "name": "ability_desc",
+      "value": "AWG Tunnel Manager"
+    },
+    {
+      "name": "settings",
+      "value": "Settings"
+    },
+    {
+      "name": "create_activity_title",
+      "value": "Create Tunnel"
+    },
+    {
+      "name": "log_viewer_title",
+      "value": "Log Viewer"
+    },
+    {
+      "name": "tunnels",
+      "value": "Tunnels"
+    },
+    {
+      "name": "tunnel_count",
+      "value": "1 tunnel"
+    },
+    {
+      "name": "tunnels_count",
+      "value": "%d tunnels"
+    },
+    {
+      "name": "add_tunnel",
+      "value": "Add Tunnel"
+    },
+    {
+      "name": "add_tunnels_subtitle",
+      "value": "Import a file or paste a configuration"
+    },
+    {
+      "name": "import_conf_only",
+      "value": "File must have a .conf extension"
+    },
+    {
+      "name": "illegal_file_name",
+      "value": "Illegal file name"
+    },
+    {
+      "name": "invalid_tunnel_name",
+      "value": "Invalid tunnel name"
+    },
+    {
+      "name": "edit_tunnel",
+      "value": "Edit Tunnel"
+    },
+    {
+      "name": "import_tunnel",
+      "value": "Import from File"
+    },
+    {
+      "name": "delete_tunnel",
+      "value": "Delete"
+    },
+    {
+      "name": "tunnel_name",
+      "value": "Tunnel Name"
+    },
+    {
+      "name": "interface_section",
+      "value": "Interface"
+    },
+    {
+      "name": "private_key",
+      "value": "Private Key"
+    },
+    {
+      "name": "public_key",
+      "value": "Public Key"
+    },
+    {
+      "name": "pre_shared_key",
+      "value": "PreSharedKey"
+    },
+    {
+      "name": "address",
+      "value": "Address"
+    },
+    {
+      "name": "dns",
+      "value": "DNS"
+    },
+    {
+      "name": "listen_port",
+      "value": "ListenPort"
+    },
+    {
+      "name": "mtu",
+      "value": "MTU"
+    },
+    {
+      "name": "allowed_ips",
+      "value": "AllowedIPs"
+    },
+    {
+      "name": "endpoint",
+      "value": "Endpoint"
+    },
+    {
+      "name": "persistent_keepalive",
+      "value": "PersistentKeepalive"
+    },
+    {
+      "name": "jc",
+      "value": "Jc"
+    },
+    {
+      "name": "jmin",
+      "value": "Jmin"
+    },
+    {
+      "name": "jmax",
+      "value": "Jmax"
+    },
+    {
+      "name": "s1",
+      "value": "S1"
+    },
+    {
+      "name": "s2",
+      "value": "S2"
+    },
+    {
+      "name": "s3",
+      "value": "S3"
+    },
+    {
+      "name": "s4",
+      "value": "S4"
+    },
+    {
+      "name": "h1",
+      "value": "H1"
+    },
+    {
+      "name": "h2",
+      "value": "H2"
+    },
+    {
+      "name": "h3",
+      "value": "H3"
+    },
+    {
+      "name": "h4",
+      "value": "H4"
+    },
+    {
+      "name": "i1",
+      "value": "I1"
+    },
+    {
+      "name": "i2",
+      "value": "I2"
+    },
+    {
+      "name": "i3",
+      "value": "I3"
+    },
+    {
+      "name": "i4",
+      "value": "I4"
+    },
+    {
+      "name": "i5",
+      "value": "I5"
+    },
+    {
+      "name": "header_protection_key",
+      "value": "HeaderProtectionKey"
+    },
+    {
+      "name": "content_padding_addition",
+      "value": "ContentPaddingAddition"
+    },
+    {
+      "name": "rekey_after_time",
+      "value": "RekeyAfterTime"
+    },
+    {
+      "name": "rekey_timeout",
+      "value": "RekeyTimeout"
+    },
+    {
+      "name": "reject_after_time",
+      "value": "RejectAfterTime"
+    },
+    {
+      "name": "keepalive_timeout",
+      "value": "KeepaliveTimeout"
+    },
+    {
+      "name": "max_handshake_attempts",
+      "value": "MaxHandshakeAttempts"
+    },
+    {
+      "name": "random_trailers",
+      "value": "RandomTrailers"
+    },
+    {
+      "name": "disable_cookies",
+      "value": "DisableCookies"
+    },
+    {
+      "name": "generate_key",
+      "value": "Generate Key"
+    },
+    {
+      "name": "save",
+      "value": "Save"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "add_peer",
+      "value": "Add Peer"
+    },
+    {
+      "name": "no_tunnels",
+      "value": "No tunnels configured"
+    },
+    {
+      "name": "connected",
+      "value": "Connected"
+    },
+    {
+      "name": "disconnected",
+      "value": "Disconnected"
+    },
+    {
+      "name": "connecting",
+      "value": "Connecting..."
+    },
+    {
+      "name": "download",
+      "value": "Download"
+    },
+    {
+      "name": "upload",
+      "value": "Upload"
+    },
+    {
+      "name": "last_handshake",
+      "value": "Last Handshake"
+    },
+    {
+      "name": "dark_theme",
+      "value": "Dark Theme"
+    },
+    {
+      "name": "version",
+      "value": "Version"
+    },
+    {
+      "name": "log_viewer",
+      "value": "Log Viewer"
+    },
+    {
+      "name": "exclude_from_tunnel",
+      "value": "Exclude"
+    },
+    {
+      "name": "include_in_tunnel",
+      "value": "Include only"
+    },
+    {
+      "name": "import_config",
+      "value": "Import Configuration"
+    },
+    {
+      "name": "new_tunnel_name",
+      "value": "New Tunnel Name"
+    },
+    {
+      "name": "or_paste_config",
+      "value": "or paste a configuration below"
+    },
+    {
+      "name": "log_clear",
+      "value": "Clear"
+    },
+    {
+      "name": "log_filter_hint",
+      "value": "Filter by tag or message..."
+    },
+    {
+      "name": "log_entries_count",
+      "value": "%d entries"
+    },
+    {
+      "name": "empty_hint",
+      "value": "Import a .conf file or paste a configuration to create your first tunnel"
+    },
+    {
+      "name": "rename",
+      "value": "Rename"
+    },
+    {
+      "name": "connect",
+      "value": "Connect"
+    },
+    {
+      "name": "disconnect",
+      "value": "Disconnect"
+    },
+    {
+      "name": "offline",
+      "value": "Offline"
+    },
+    {
+      "name": "statistics",
+      "value": "Statistics"
+    },
+    {
+      "name": "peers_section",
+      "value": "Peers"
+    },
+    {
+      "name": "peer",
+      "value": "Peer"
+    },
+    {
+      "name": "section_appearance",
+      "value": "Appearance"
+    },
+    {
+      "name": "section_about",
+      "value": "About"
+    },
+    {
+      "name": "dark_theme_hint",
+      "value": "Use a dark color scheme"
+    },
+    {
+      "name": "transfer_bytes",
+      "value": "%d B"
+    },
+    {
+      "name": "transfer_kibibytes",
+      "value": "%.2f KiB"
+    },
+    {
+      "name": "transfer_mibibytes",
+      "value": "%.2f MiB"
+    },
+    {
+      "name": "transfer_gibibytes",
+      "value": "%.2f GiB"
+    },
+    {
+      "name": "transfer_tibibytes",
+      "value": "%.2f TiB"
+    },
+    {
+      "name": "latest_handshake_ago",
+      "value": "%s ago"
+    },
+    {
+      "name": "unknown_error",
+      "value": "Unknown error"
+    },
+    {
+      "name": "generic_error",
+      "value": "Unknown “%s” error"
+    },
+    {
+      "name": "module_version_error",
+      "value": "Unable to determine kernel module version"
+    },
+    {
+      "name": "tunnel_config_error",
+      "value": "Unable to configure tunnel (awg-quick returned %d)"
+    },
+    {
+      "name": "no_config_error",
+      "value": "Trying to bring up a tunnel with no config"
+    },
+    {
+      "name": "vpn_not_authorized_error",
+      "value": "VPN service not authorized by user"
+    },
+    {
+      "name": "vpn_start_error",
+      "value": "Unable to start the VPN service"
+    },
+    {
+      "name": "tun_create_error",
+      "value": "Unable to create tun device"
+    },
+    {
+      "name": "tunnel_on_error",
+      "value": "Unable to turn tunnel on (wgTurnOn returned %d)"
+    },
+    {
+      "name": "tunnel_dns_failure",
+      "value": "Unable to resolve DNS hostname: “%s”"
+    },
+    {
+      "name": "bad_config_context",
+      "value": "%1$s’s %2$s"
+    },
+    {
+      "name": "bad_config_context_top_level",
+      "value": "%s"
+    },
+    {
+      "name": "bad_config_error",
+      "value": "%1$s in %2$s"
+    },
+    {
+      "name": "bad_config_explanation_pka",
+      "value": ": Must be positive and no more than 65535"
+    },
+    {
+      "name": "bad_config_explanation_positive_number",
+      "value": ": Must be positive"
+    },
+    {
+      "name": "bad_config_explanation_udp_port",
+      "value": ": Must be a valid UDP port number"
+    },
+    {
+      "name": "bad_config_reason_invalid_key",
+      "value": "Invalid key"
+    },
+    {
+      "name": "bad_config_reason_invalid_value",
+      "value": "Invalid value"
+    },
+    {
+      "name": "bad_config_reason_missing_attribute",
+      "value": "Missing attribute"
+    },
+    {
+      "name": "bad_config_reason_missing_section",
+      "value": "Missing section"
+    },
+    {
+      "name": "bad_config_reason_syntax_error",
+      "value": "Syntax error"
+    },
+    {
+      "name": "bad_config_reason_unknown_attribute",
+      "value": "Unknown attribute"
+    },
+    {
+      "name": "bad_config_reason_unknown_section",
+      "value": "Unknown section"
+    },
+    {
+      "name": "key_contents_error",
+      "value": "Bad characters in key"
+    },
+    {
+      "name": "key_length_explanation_base64",
+      "value": ": AmneziaWG base64 keys must be 44 characters (32 bytes)"
+    },
+    {
+      "name": "key_length_explanation_binary",
+      "value": ": AmneziaWG keys must be 32 bytes"
+    },
+    {
+      "name": "key_length_explanation_hex",
+      "value": ": AmneziaWG hex keys must be 64 characters (32 bytes)"
+    },
+    {
+      "name": "parse_error_generic",
+      "value": "string"
+    },
+    {
+      "name": "parse_error_inet_address",
+      "value": "IP address"
+    },
+    {
+      "name": "parse_error_inet_endpoint",
+      "value": "endpoint"
+    },
+    {
+      "name": "parse_error_inet_network",
+      "value": "IP network"
+    },
+    {
+      "name": "parse_error_integer",
+      "value": "number"
+    },
+    {
+      "name": "parse_error_reason",
+      "value": "Cannot parse %1$s “%2$s”"
+    },
+    {
+      "name": "rename_tunnel_title",
+      "value": "Rename Tunnel"
+    },
+    {
+      "name": "rename_tunnel_hint",
+      "value": "Enter the new tunnel name"
+    },
+    {
+      "name": "ok_rename",
+      "value": "Rename"
+    },
+    {
+      "name": "language",
+      "value": "Language"
+    },
+    {
+      "name": "language_hint",
+      "value": "App interface language"
+    },
+    {
+      "name": "language_system",
+      "value": "System default"
+    },
+    {
+      "name": "language_zh",
+      "value": "中文"
+    },
+    {
+      "name": "language_en",
+      "value": "English"
+    },
+    {
+      "name": "section_language",
+      "value": "Language"
+    },
+    {
+      "name": "renamed",
+      "value": "Renamed"
+    },
+    {
+      "name": "developer_mode",
+      "value": "Developer mode"
+    },
+    {
+      "name": "developer_mode_hint",
+      "value": "Expose the stop-extension debug action"
+    },
+    {
+      "name": "section_developer",
+      "value": "Developer"
+    },
+    {
+      "name": "stop_extension",
+      "value": "Stop VPN extension"
+    },
+    {
+      "name": "stop_extension_hint",
+      "value": "Stops the running extension on the spot (debug)"
+    },
+    {
+      "name": "debug_stop_toast",
+      "value": "VPN extension stopped"
+    },
+    {
+      "name": "time_days",
+      "value": "days"
+    },
+    {
+      "name": "time_hours",
+      "value": "hrs"
+    },
+    {
+      "name": "time_minutes",
+      "value": "mins"
+    },
+    {
+      "name": "time_seconds",
+      "value": "secs"
+    },
+    {
+      "name": "time_now",
+      "value": "now"
+    },
+    {
+      "name": "placeholder_random",
+      "value": "Random"
+    },
+    {
+      "name": "placeholder_automatic",
+      "value": "Automatic"
+    },
+    {
+      "name": "placeholder_name_tunnel",
+      "value": "Name your tunnel"
+    },
+    {
+      "name": "placeholder_generated",
+      "value": "Generated"
+    },
+    {
+      "name": "generate_key_failed",
+      "value": "Key generation failed: "
+    },
+    {
+      "name": "stats_rx_tx",
+      "value": "rx: %1$s  ·  tx: %2$s"
+    },
+    {
+      "name": "tunnel_already_exists",
+      "value": "Tunnel \"%s\" already exists"
+    },
+    {
+      "name": "start",
+      "value": "Start"
+    }
+  ]
+}

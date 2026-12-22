@@ -1,0 +1,628 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "AWG"
+    },
+    {
+      "name": "module_desc",
+      "value": "AWG HarmonyOS 版"
+    },
+    {
+      "name": "ability_desc",
+      "value": "AWG 隧道管理器"
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "create_activity_title",
+      "value": "创建隧道"
+    },
+    {
+      "name": "log_viewer_title",
+      "value": "日志查看器"
+    },
+    {
+      "name": "tunnels",
+      "value": "隧道"
+    },
+    {
+      "name": "tunnel_count",
+      "value": "1 个隧道"
+    },
+    {
+      "name": "tunnels_count",
+      "value": "%d 个隧道"
+    },
+    {
+      "name": "add_tunnel",
+      "value": "添加隧道"
+    },
+    {
+      "name": "add_tunnels_subtitle",
+      "value": "从文件导入或粘贴配置"
+    },
+    {
+      "name": "import_conf_only",
+      "value": "文件必须是 .conf 扩展名"
+    },
+    {
+      "name": "illegal_file_name",
+      "value": "文件名不合法"
+    },
+    {
+      "name": "invalid_tunnel_name",
+      "value": "隧道名称不合法"
+    },
+    {
+      "name": "edit_tunnel",
+      "value": "编辑隧道"
+    },
+    {
+      "name": "import_tunnel",
+      "value": "从文件导入"
+    },
+    {
+      "name": "delete_tunnel",
+      "value": "删除"
+    },
+    {
+      "name": "tunnel_name",
+      "value": "隧道名称"
+    },
+    {
+      "name": "interface_section",
+      "value": "接口"
+    },
+    {
+      "name": "private_key",
+      "value": "私钥"
+    },
+    {
+      "name": "public_key",
+      "value": "公钥"
+    },
+    {
+      "name": "pre_shared_key",
+      "value": "预共享密钥"
+    },
+    {
+      "name": "address",
+      "value": "地址"
+    },
+    {
+      "name": "dns",
+      "value": "DNS"
+    },
+    {
+      "name": "listen_port",
+      "value": "监听端口"
+    },
+    {
+      "name": "mtu",
+      "value": "MTU"
+    },
+    {
+      "name": "allowed_ips",
+      "value": "AllowedIPs"
+    },
+    {
+      "name": "endpoint",
+      "value": "端点"
+    },
+    {
+      "name": "persistent_keepalive",
+      "value": "持久保活"
+    },
+    {
+      "name": "jc",
+      "value": "Jc"
+    },
+    {
+      "name": "jmin",
+      "value": "Jmin"
+    },
+    {
+      "name": "jmax",
+      "value": "Jmax"
+    },
+    {
+      "name": "s1",
+      "value": "S1"
+    },
+    {
+      "name": "s2",
+      "value": "S2"
+    },
+    {
+      "name": "s3",
+      "value": "S3"
+    },
+    {
+      "name": "s4",
+      "value": "S4"
+    },
+    {
+      "name": "h1",
+      "value": "H1"
+    },
+    {
+      "name": "h2",
+      "value": "H2"
+    },
+    {
+      "name": "h3",
+      "value": "H3"
+    },
+    {
+      "name": "h4",
+      "value": "H4"
+    },
+    {
+      "name": "i1",
+      "value": "I1"
+    },
+    {
+      "name": "i2",
+      "value": "I2"
+    },
+    {
+      "name": "i3",
+      "value": "I3"
+    },
+    {
+      "name": "i4",
+      "value": "I4"
+    },
+    {
+      "name": "i5",
+      "value": "I5"
+    },
+    {
+      "name": "header_protection_key",
+      "value": "头部保护密钥"
+    },
+    {
+      "name": "content_padding_addition",
+      "value": "内容填充增量"
+    },
+    {
+      "name": "rekey_after_time",
+      "value": "重新加密时间"
+    },
+    {
+      "name": "rekey_timeout",
+      "value": "重新加密超时"
+    },
+    {
+      "name": "reject_after_time",
+      "value": "拒绝时间"
+    },
+    {
+      "name": "keepalive_timeout",
+      "value": "保活超时"
+    },
+    {
+      "name": "max_handshake_attempts",
+      "value": "最大握手次数"
+    },
+    {
+      "name": "random_trailers",
+      "value": "随机尾部"
+    },
+    {
+      "name": "disable_cookies",
+      "value": "禁用 Cookie"
+    },
+    {
+      "name": "generate_key",
+      "value": "生成密钥"
+    },
+    {
+      "name": "save",
+      "value": "保存"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "ok",
+      "value": "确定"
+    },
+    {
+      "name": "add_peer",
+      "value": "添加节点"
+    },
+    {
+      "name": "no_tunnels",
+      "value": "暂无隧道"
+    },
+    {
+      "name": "connected",
+      "value": "已连接"
+    },
+    {
+      "name": "disconnected",
+      "value": "未连接"
+    },
+    {
+      "name": "connecting",
+      "value": "连接中…"
+    },
+    {
+      "name": "download",
+      "value": "下载"
+    },
+    {
+      "name": "upload",
+      "value": "上传"
+    },
+    {
+      "name": "last_handshake",
+      "value": "最近握手"
+    },
+    {
+      "name": "dark_theme",
+      "value": "深色主题"
+    },
+    {
+      "name": "version",
+      "value": "版本"
+    },
+    {
+      "name": "log_viewer",
+      "value": "日志查看器"
+    },
+    {
+      "name": "exclude_from_tunnel",
+      "value": "排除"
+    },
+    {
+      "name": "include_in_tunnel",
+      "value": "仅包含"
+    },
+    {
+      "name": "import_config",
+      "value": "导入配置"
+    },
+    {
+      "name": "new_tunnel_name",
+      "value": "新的隧道名称"
+    },
+    {
+      "name": "or_paste_config",
+      "value": "或粘贴配置"
+    },
+    {
+      "name": "log_clear",
+      "value": "清除"
+    },
+    {
+      "name": "log_filter_hint",
+      "value": "按标签或消息过滤..."
+    },
+    {
+      "name": "log_entries_count",
+      "value": "%d 条日志"
+    },
+    {
+      "name": "empty_hint",
+      "value": "导入 .conf 文件或粘贴配置，创建你的第一个隧道"
+    },
+    {
+      "name": "rename",
+      "value": "重命名"
+    },
+    {
+      "name": "connect",
+      "value": "连接"
+    },
+    {
+      "name": "disconnect",
+      "value": "断开连接"
+    },
+    {
+      "name": "offline",
+      "value": "离线"
+    },
+    {
+      "name": "statistics",
+      "value": "统计"
+    },
+    {
+      "name": "peers_section",
+      "value": "节点"
+    },
+    {
+      "name": "peer",
+      "value": "节点"
+    },
+    {
+      "name": "section_appearance",
+      "value": "外观"
+    },
+    {
+      "name": "section_about",
+      "value": "关于"
+    },
+    {
+      "name": "dark_theme_hint",
+      "value": "使用深色配色方案"
+    },
+    {
+      "name": "transfer_bytes",
+      "value": "%d B"
+    },
+    {
+      "name": "transfer_kibibytes",
+      "value": "%.2f KiB"
+    },
+    {
+      "name": "transfer_mibibytes",
+      "value": "%.2f MiB"
+    },
+    {
+      "name": "transfer_gibibytes",
+      "value": "%.2f GiB"
+    },
+    {
+      "name": "transfer_tibibytes",
+      "value": "%.2f TiB"
+    },
+    {
+      "name": "latest_handshake_ago",
+      "value": "%s 前"
+    },
+    {
+      "name": "unknown_error",
+      "value": "未知错误"
+    },
+    {
+      "name": "generic_error",
+      "value": "未知 “%s” 错误"
+    },
+    {
+      "name": "module_version_error",
+      "value": "无法确定内核模块版本"
+    },
+    {
+      "name": "tunnel_config_error",
+      "value": "隧道配置失败（awg-quick 返回 %d）"
+    },
+    {
+      "name": "no_config_error",
+      "value": "正在启动没有配置的隧道"
+    },
+    {
+      "name": "vpn_not_authorized_error",
+      "value": "VPN 服务未获用户授权"
+    },
+    {
+      "name": "vpn_start_error",
+      "value": "无法启动 VPN 服务"
+    },
+    {
+      "name": "tun_create_error",
+      "value": "无法创建 tun 设备"
+    },
+    {
+      "name": "tunnel_on_error",
+      "value": "无法开启隧道（wgTurnOn 返回 %d）"
+    },
+    {
+      "name": "tunnel_dns_failure",
+      "value": "无法解析 DNS 主机名：“%s”"
+    },
+    {
+      "name": "bad_config_context",
+      "value": "%1$s 的 %2$s"
+    },
+    {
+      "name": "bad_config_context_top_level",
+      "value": "%s"
+    },
+    {
+      "name": "bad_config_error",
+      "value": "%1$s，位于 %2$s"
+    },
+    {
+      "name": "bad_config_explanation_pka",
+      "value": "：必须为正数且不超过 65535"
+    },
+    {
+      "name": "bad_config_explanation_positive_number",
+      "value": "：必须为正数"
+    },
+    {
+      "name": "bad_config_explanation_udp_port",
+      "value": "：必须是有效的 UDP 端口号"
+    },
+    {
+      "name": "bad_config_reason_invalid_key",
+      "value": "密钥无效"
+    },
+    {
+      "name": "bad_config_reason_invalid_value",
+      "value": "值无效"
+    },
+    {
+      "name": "bad_config_reason_missing_attribute",
+      "value": "缺少属性"
+    },
+    {
+      "name": "bad_config_reason_missing_section",
+      "value": "缺少节"
+    },
+    {
+      "name": "bad_config_reason_syntax_error",
+      "value": "语法错误"
+    },
+    {
+      "name": "bad_config_reason_unknown_attribute",
+      "value": "未知属性"
+    },
+    {
+      "name": "bad_config_reason_unknown_section",
+      "value": "未知节"
+    },
+    {
+      "name": "key_contents_error",
+      "value": "密钥包含非法字符"
+    },
+    {
+      "name": "key_length_explanation_base64",
+      "value": "：AmneziaWG base64 密钥必须为 44 个字符（32 字节）"
+    },
+    {
+      "name": "key_length_explanation_binary",
+      "value": "：AmneziaWG 密钥必须为 32 字节"
+    },
+    {
+      "name": "key_length_explanation_hex",
+      "value": "：AmneziaWG hex 密钥必须为 64 个字符（32 字节）"
+    },
+    {
+      "name": "parse_error_generic",
+      "value": "字符串"
+    },
+    {
+      "name": "parse_error_inet_address",
+      "value": "IP 地址"
+    },
+    {
+      "name": "parse_error_inet_endpoint",
+      "value": "端点"
+    },
+    {
+      "name": "parse_error_inet_network",
+      "value": "IP 网段"
+    },
+    {
+      "name": "parse_error_integer",
+      "value": "数字"
+    },
+    {
+      "name": "parse_error_reason",
+      "value": "无法解析 %1$s “%2$s”"
+    },
+    {
+      "name": "rename_tunnel_title",
+      "value": "重命名隧道"
+    },
+    {
+      "name": "rename_tunnel_hint",
+      "value": "输入新的隧道名称"
+    },
+    {
+      "name": "ok_rename",
+      "value": "改名"
+    },
+    {
+      "name": "language",
+      "value": "语言"
+    },
+    {
+      "name": "language_hint",
+      "value": "应用界面语言"
+    },
+    {
+      "name": "language_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "language_zh",
+      "value": "中文"
+    },
+    {
+      "name": "language_en",
+      "value": "English"
+    },
+    {
+      "name": "section_language",
+      "value": "语言"
+    },
+    {
+      "name": "renamed",
+      "value": "已重命名"
+    },
+    {
+      "name": "developer_mode",
+      "value": "开发者模式"
+    },
+    {
+      "name": "developer_mode_hint",
+      "value": "显示停止扩展的调试操作"
+    },
+    {
+      "name": "section_developer",
+      "value": "开发者"
+    },
+    {
+      "name": "stop_extension",
+      "value": "停止 VPN 扩展"
+    },
+    {
+      "name": "stop_extension_hint",
+      "value": "立即停止运行中的扩展（调试）"
+    },
+    {
+      "name": "debug_stop_toast",
+      "value": "VPN 扩展已停止"
+    },
+    {
+      "name": "time_days",
+      "value": "天"
+    },
+    {
+      "name": "time_hours",
+      "value": "小时"
+    },
+    {
+      "name": "time_minutes",
+      "value": "分钟"
+    },
+    {
+      "name": "time_seconds",
+      "value": "秒"
+    },
+    {
+      "name": "time_now",
+      "value": "刚刚"
+    },
+    {
+      "name": "placeholder_random",
+      "value": "随机"
+    },
+    {
+      "name": "placeholder_automatic",
+      "value": "自动"
+    },
+    {
+      "name": "placeholder_name_tunnel",
+      "value": "为隧道命名"
+    },
+    {
+      "name": "placeholder_generated",
+      "value": "已生成"
+    },
+    {
+      "name": "generate_key_failed",
+      "value": "密钥生成失败："
+    },
+    {
+      "name": "stats_rx_tx",
+      "value": "rx: %1$s  ·  tx: %2$s"
+    },
+    {
+      "name": "tunnel_already_exists",
+      "value": "隧道“%s”已存在"
+    },
+    {
+      "name": "start",
+      "value": "启动"
+    }
+  ]
+}

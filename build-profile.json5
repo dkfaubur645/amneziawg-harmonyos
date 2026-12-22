@@ -1,0 +1,48 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\xiaolei\\.ohos\\config\\default_amneziawg-harmonyos_Ww57FZgzeH9AKa1c_JqV2CqpTLvxdCL-2YDVVCbrB88=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BAD0545AEFAD0995B16136FF9288581AA309A844550F48F14341E47829B4C3F57C7773D2C29062D",
+          "profile": "C:\\Users\\xiaolei\\.ohos\\config\\default_amneziawg-harmonyos_Ww57FZgzeH9AKa1c_JqV2CqpTLvxdCL-2YDVVCbrB88=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\xiaolei\\.ohos\\config\\default_amneziawg-harmonyos_Ww57FZgzeH9AKa1c_JqV2CqpTLvxdCL-2YDVVCbrB88=.p12",
+          "storePassword": "0000001BD42CDB1A1D67701726CB7E7E2B59EAF62E152F9EAFF3B1B69EB0A8802AA00CAF798A8857ABBE7F"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        },
+        "targetSdkVersion": "6.1.1(24)"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
